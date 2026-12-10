@@ -1,0 +1,11 @@
+Actual;Most similar Groundtruth Match;Similarity
+As a local guide, I want to Contribute essential information;As a local guide I want to add a hike description So that users can look at it;0.275
+As a local guide, I want to Upload pictures;As a local guide I want to insert a hut description;0.261
+As a local guide, I want to Link parking lotshuts to trails;As a local guide I want to add parking lots and huts as start/arrivals points for hikes;0.688
+As a local guide, I want to Add detailed descriptions;As a local guide I want to insert a hut description;0.487
+As a local guide, I want to Monitor and report trail conditions;As a local guide I want to add a hike description So that users can look at it;0.473
+;As a local guide I want to add a parking lot;
+;As a local guide I want to link a hut to a hike So that hikers can better plan their hike;
+;As a local guide I want to define reference points for a hike I added So that hikers can be tracked;
+;As a local guide I want to register To be able to access reserved features;
+;As a local guide I want to modify and delete hikes I added;
